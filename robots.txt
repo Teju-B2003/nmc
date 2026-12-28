@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newtownmedicalcentre.co.in/sitemap.xml
